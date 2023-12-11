@@ -1,4 +1,5 @@
-/!\ **IMPORTANT NOTICE REGARDING FORMATTING** /!\\ 
+**/!\\ IMPORTANT NOTICE REGARDING FORMATTING /!\\**
+ 
 This is the SRU exception documentation for Pro for WSL.
 This page goes the [Ubuntu Wiki](https://wiki.ubuntu.com/UbuntuProForWSLUpdates) and must follow the moinmoin syntax.
 
