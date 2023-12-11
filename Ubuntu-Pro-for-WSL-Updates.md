@@ -137,6 +137,8 @@ non-EOL release at that time.
 
 == Upstream QA ==
 
+The QA process is details in [[https://github.com/canonical/ubuntu-pro-for-windows/wiki/QA-Process|upstream QA documentation]].
+
 [[https://github.com/canonical/ubuntu-pro-for-windows/actions/workflows/qa.yaml|wsl-pro-service repo]]
 has a suite of automated integration tests that cover WSL in Azure and on real hardware. It
 exercises the bulk of features functionality delivered on all supported releases, i.e.  LTS releases
