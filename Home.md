@@ -4,4 +4,4 @@ You can check the various documentation sections for your desired topic. They ar
 
 ## Documentation
 
-The documentation for Ubuntu Pro for Windows is on [Read the docs](https://canonical-ubuntu-pro-for-windows.readthedocs-hosted.com/en/latest/).
+Documentation, tutorials, how-to guides, and more will be hosted on [Read the docs](https://canonical-ubuntu-pro-for-windows.readthedocs-hosted.com/en/latest/).
