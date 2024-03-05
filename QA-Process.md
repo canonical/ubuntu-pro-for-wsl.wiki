@@ -1,1 +1,0 @@
-https://github.com/canonical/ubuntu-pro-for-wsl/wiki/Ubuntu-Pro-for-WSL-Updates
