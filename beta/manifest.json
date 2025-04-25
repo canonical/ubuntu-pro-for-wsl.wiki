@@ -2,12 +2,12 @@
     "ModernDistributions": {
         "Ubuntu": [
             {
-                "Name": "Ubuntu",
-                "FriendlyName": "Ubuntu",
-                "Default": true,
+                "Name": "Ubuntu-22.04",
+                "FriendlyName": "Ubuntu 22.04 LTS",
+                "Default": false,
                 "Amd64Url": {
-                    "Url": "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&authuser=0&confirm=t",
-                    "Sha256": "5d1eea52103166f1c460dc012ed325c6eb31d2ce16ef6a00ffdfda8e99e12f43"
+                    "Url": "https://up4w.blob.core.windows.net/beta/wsl_images/ubuntu_22.04.wsl",
+                    "Sha256": "c000215230c445af099873ec77cec24229ac611a471fc5433cdd4e0f1230bea9"
                 }
             },
             {
@@ -15,24 +15,20 @@
                 "FriendlyName": "Ubuntu 24.04 LTS",
                 "Default": false,
                 "Amd64Url": {
-                    "Url": "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&authuser=0&confirm=t",
-                    "Sha256": "5d1eea52103166f1c460dc012ed325c6eb31d2ce16ef6a00ffdfda8e99e12f43"
+                    "Url": "https://up4w.blob.core.windows.net/beta/wsl_images/ubuntu_24.04.wsl",
+                    "Sha256": "93d818b7b80af9efa9ed4bcd0317f99786ce8f6e154e7c7819c835786d56b7b5"
+                }
+            },
+            {
+                "Name": "Ubuntu",
+                "FriendlyName": "Ubuntu",
+                "Default": true,
+                "Amd64Url": {
+                    "Url": "https://up4w.blob.core.windows.net/beta/wsl_images/ubuntu_24.04.wsl",
+                    "Sha256": "93d818b7b80af9efa9ed4bcd0317f99786ce8f6e154e7c7819c835786d56b7b5"
                 }
             }
         ]
-    },
-    "Default": "Ubuntu",
-    "Distributions": [
-        {
-            "Name": "Ubuntu-22.04",
-            "FriendlyName": "Ubuntu 22.04 LTS",
-            "StoreAppId": "9PN20MSR04DW",
-            "Amd64": true,
-            "Arm64": true,
-            "Amd64PackageUrl": "https://drive.usercontent.google.com/download?id=1CC60n2E1wBzZ4_rOKR6b-L_FO6AwbLAd&export=download&authuser=0&confirm=t",
-            "Arm64PackageUrl": "https://drive.usercontent.google.com/download?id=1CnpNX6o3rrAhJ1N5iGCO_LQDFlDGCzgL&export=download&authuser=0&confirm=t",
-            "PackageFamilyName": "CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc"
-        }
-    ]
+    }
 }
 
