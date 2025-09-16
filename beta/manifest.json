@@ -7,7 +7,7 @@
                 "Default": false,
                 "Amd64Url": {
                     "Url": "https://up4w.blob.core.windows.net/beta/wsl_images/ubuntu_22.04.wsl",
-                    "Sha256": "c000215230c445af099873ec77cec24229ac611a471fc5433cdd4e0f1230bea9"
+                    "Sha256": "7673173c65a36bc147899fa9535b1a3063a0ea5f9067cb1d54c637fe288418f1"
                 }
             },
             {
@@ -16,7 +16,7 @@
                 "Default": false,
                 "Amd64Url": {
                     "Url": "https://up4w.blob.core.windows.net/beta/wsl_images/ubuntu_24.04.wsl",
-                    "Sha256": "93d818b7b80af9efa9ed4bcd0317f99786ce8f6e154e7c7819c835786d56b7b5"
+                    "Sha256": "c553c650e61a089417623dc4dfe35e74e36e7ef16ac74e61c428afbccbf14e48"
                 }
             },
             {
@@ -25,7 +25,7 @@
                 "Default": true,
                 "Amd64Url": {
                     "Url": "https://up4w.blob.core.windows.net/beta/wsl_images/ubuntu_24.04.wsl",
-                    "Sha256": "93d818b7b80af9efa9ed4bcd0317f99786ce8f6e154e7c7819c835786d56b7b5"
+                    "Sha256": "c553c650e61a089417623dc4dfe35e74e36e7ef16ac74e61c428afbccbf14e48"
                 }
             }
         ]
